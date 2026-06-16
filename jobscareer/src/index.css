@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+
+:root {
+  --bg: #fafafa;
+  --bg-2: #f3f0e6;
+  --ink: #121212;
+  --ink-2: #4a4a4a;
+  --yellow: #ffd836;
+  --mint: #a3e6d0;
+  --lilac: #d4c4fb;
+  --coral: #ff6b6b;
+}
+html,
+body,
+#root {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Work Sans", system-ui, sans-serif;
+}
+
+.font-display {
+  font-family: "Archivo Black", "Space Grotesk", sans-serif;
+  letter-spacing: -0.02em;
+}
+
+
+/* Add to your global CSS file */
+.ad-slot {
+  min-width: 300px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.ad-slot ins.adsbygoogle {
+  min-width: 300px;
+  width: 100%;
+}
+
+/* Ensure flex/grid containers don't collapse */
+.flex > .ad-slot,
+.grid > .ad-slot {
+  min-width: 300px;
+  flex-shrink: 0;
+}
+
+
+.brutal {
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 0 var(--ink);
+}
+
+.brutal-lg {
+  border: 2px solid var(--ink);
+  box-shadow: 6px 6px 0 0 var(--ink);
+}
+
+.brutal-hover {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.brutal-hover:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0 0 var(--ink);
+}
+.brutal-hover:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 0 var(--ink);
+}
+
+.btn-primary {
+  background: var(--yellow);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 0 var(--ink);
+  font-weight: 700;
+  padding: 0.7rem 1.25rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.btn-primary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 0 var(--ink);
+}
+.btn-primary:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 0 var(--ink);
+}
+
+.btn-secondary {
+  background: var(--mint);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 0 var(--ink);
+  font-weight: 700;
+  padding: 0.7rem 1.25rem;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.btn-secondary:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 0 var(--ink);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+  padding: 0.5rem 1rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn-ghost:hover {
+  background: var(--bg-2);
+}
+
+.brutal-input {
+  background: #fff;
+  border: 2px solid var(--ink);
+  box-shadow: 4px 4px 0 0 var(--ink);
+  padding: 0.65rem 0.9rem;
+  width: 100%;
+  outline: none;
+  font: inherit;
+}
+.brutal-input:focus {
+  box-shadow: 6px 6px 0 0 var(--ink);
+}
+
+.tag {
+  background: var(--bg-2);
+  border: 2px solid var(--ink);
+  padding: 0.15rem 0.55rem;
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.ad-slot {
+  background: var(--bg-2);
+  border: 2px dashed var(--ink);
+  color: var(--ink-2);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.7rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  min-height: 90px;
+  position: relative;
+  overflow: hidden;
+}
+.ad-slot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.skeleton {
+  background: linear-gradient(90deg, #eee 0%, #f7f7f7 50%, #eee 100%);
+  background-size: 200% 100%;
+  animation: shimmer 1.4s infinite;
+  border: 2px solid var(--ink);
+}
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+::selection {
+  background: var(--yellow);
+  color: var(--ink);
+}
